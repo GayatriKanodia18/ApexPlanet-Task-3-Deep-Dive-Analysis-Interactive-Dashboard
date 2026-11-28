@@ -12,7 +12,7 @@ The project focuses on **Sales Performance Analysis and Customer Segmentation** 
 
 ## Objective
 
-The main objectives of this project were:
+The main objectives of this project were to:
 
 - Define and calculate key business KPIs.
 - Perform deep-dive customer segmentation analysis.
@@ -157,4 +157,155 @@ This approach helps identify high-value customers and understand how revenue is 
 ### Key Findings
 
 - **Standard Value customers** represent the largest customer base with **771 customers**.
-- **Medium
+- **Medium Value customers** include **167 customers** and contribute significant revenue.
+- Only **9 High Value customers** were identified.
+- The High Value segment generates substantial sales despite representing a very small customer base.
+- The analysis highlights the importance of retaining high-value customers while developing strategies to increase the value of medium and standard customers.
+
+---
+
+# Power BI Dashboard
+
+The project includes an interactive Power BI dashboard designed to provide a consolidated view of sales performance and customer segmentation.
+
+### Dashboard KPIs
+
+The dashboard displays:
+
+- Total Sales
+- Total Orders
+- Average Order Value
+- Total Customers
+- Total Quantity Sold
+
+### Dashboard Analysis
+
+The dashboard includes visual analysis of:
+
+- Monthly Sales Trend
+- Sales by City
+- Sales by Age Group
+- Total Customers by Customer Segment
+- Sales by Category
+- Sales by Product
+- Sales by Gender
+- Customer Sales by Customer Segment
+
+---
+
+## Dashboard Preview
+
+![Final Dashboard](Final%20Dashboard.png)
+
+---
+
+## Key Business Insights
+
+### 1. Strong Overall Sales Performance
+
+The business generated approximately **₹139.40M in total sales**, indicating significant overall transaction value.
+
+### 2. Customer Base
+
+The dataset contains **947 unique customers**, providing a broad customer base for segmentation and targeted marketing.
+
+### 3. Customer Segmentation
+
+The customer base is concentrated in the Standard Value segment, while the High Value segment contains only a small number of customers.
+
+### 4. High-Value Customer Opportunity
+
+Although the High Value segment contains only **9 customers**, these customers generate substantial sales. This indicates that customer retention and relationship management for this segment should be a priority.
+
+### 5. Category Performance
+
+**Electronics** is the highest-performing product category in terms of sales, making it an important contributor to overall revenue.
+
+### 6. Product Performance
+
+Products such as **Laptop, Mobile, and Book** demonstrate strong sales performance compared with several other products.
+
+### 7. Gender Analysis
+
+The dashboard allows comparison of sales performance between male and female customers and supports targeted customer engagement strategies.
+
+---
+
+# Business Recommendations
+
+Based on the deep-dive analysis, the following recommendations can be considered:
+
+### 1. Retain High-Value Customers
+
+Develop loyalty programs, personalized offers, and relationship management strategies for High Value customers.
+
+### 2. Convert Medium-Value Customers
+
+Identify Medium Value customers with increasing purchase activity and provide targeted offers to encourage them to move into the High Value segment.
+
+### 3. Increase Standard Customer Value
+
+Use personalized promotions, cross-selling, and product recommendations to increase the average spending of Standard Value customers.
+
+### 4. Focus on High-Performing Categories
+
+Continue monitoring high-performing categories such as Electronics and identify opportunities for additional product expansion.
+
+### 5. Monitor Sales Trends
+
+Use the monthly sales trend to identify periods of high and low performance and support better campaign and inventory planning.
+
+---
+
+# Tools & Technologies
+
+The project was developed using:
+
+- **Microsoft Excel** – Data analysis and customer segmentation
+- **Power BI** – Interactive dashboard and visualization
+- **DAX** – KPI calculations and analytical measures
+
+---
+
+# Project Files
+
+| File | Description |
+|---|---|
+| `ApexPlanet_Task-3_Deep-Dive-Analysis_Interactive-Dashboard.pbix` | Power BI interactive dashboard |
+| `ApexPlanet_Task3.xlsx` | Excel-based analysis and customer segmentation |
+| `ApexPlanet_Task_3_Deep-Dive_Analysis_Report.docx` | Detailed Task 3 analysis report |
+| `Final Dashboard.png` | Final Power BI dashboard preview |
+
+---
+
+# Analytical Process
+
+```text
+Raw Sales Dataset
+        ↓
+Data Cleaning & Validation
+        ↓
+KPI Definition
+        ↓
+KPI Calculation
+        ↓
+Customer-Level Sales Aggregation
+        ↓
+Customer Segmentation
+        ↓
+Deep-Dive Analysis
+        ↓
+Power BI Dashboard
+        ↓
+Business Insights
+        ↓
+Recommendations
+
+---
+
+# Conclusion
+This project demonstrates the use of data analytics, KPI development, customer segmentation, business intelligence, and interactive dashboarding to convert transactional sales data into meaningful business insights.
+
+The final Power BI dashboard provides a consolidated view of business performance while the customer segmentation analysis helps identify opportunities for customer retention, value growth, and targeted business strategies.
+
+---
