@@ -198,6 +198,15 @@ The dashboard includes visual analysis of:
 ![Final Dashboard](Final%20Dashboard.png)
 
 ---
+## Dashboard Access
+
+The interactive Power BI dashboard is provided as a `.pbix` file in this repository.
+
+Since a live Power BI Service link is not available, the dashboard can be downloaded and opened using Microsoft Power BI Desktop.
+
+[View the Power BI Dashboard File](ApexPlanet_Task-3_Deep-Dive-Analysis_Interactive-Dashboard.pbix)
+
+---
 
 ## Key Business Insights
 
